@@ -1,0 +1,7 @@
+route,title,description,canonical,robots,og_title,og_description,og_image,twitter_card,structured_data,sitemap,notes
+/,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/,"index,follow",,,,,Organization,Yes,Replace example.com
+/about,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/about,"index,follow",,,,,Organization,Yes,Replace example.com
+/services,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/services,"index,follow",,,,,Organization,Yes,Replace example.com
+/destinations,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/destinations,"index,follow",,,,,Organization,Yes,Replace example.com
+/universities,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/universities,"index,follow",,,,,Organization,Yes,Replace example.com
+/company-documents,TO BE CONFIRMED,TO BE CONFIRMED,https://example.com/company-documents,"index,follow",,,,,Organization,Yes,Only when approved documents exist

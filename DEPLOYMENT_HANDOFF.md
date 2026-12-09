@@ -1,55 +1,25 @@
 # Deployment, Security and Handover
 
-## 1. Deployment philosophy
+## 1. Hosting and build
 
-Choose a deployment method that matches the existing application and the client's actual hosting. Do not force a serverless platform, Docker, a CMS, a database or a new framework when the brief does not require it. Verify the hosting provider's supported runtime, build process, filesystem behaviour and form delivery options.
+Use the existing application's compatible host/runtime. Do not add a CMS, server, database, container or framework unless required. Record actual build, test, output and deploy commands. Configure HTTPS, canonical domain, redirects and rollback.
 
-## 2. Environment configuration
+## 2. Public contact configuration
 
-Keep environment-specific configuration outside source code. Document variable names and purpose, never their secret values. Use the platform's secure environment settings for API keys, database credentials, SMTP credentials, OAuth secrets and webhook tokens. Never commit `.env`, production databases, private backups, session stores or uploaded private documents.
+The standard site has no Contact page and no enquiry forms unless the user explicitly changes scope. Configure only the client-verified WhatsApp number/URL, approved draft text, public email, phone, address, hours, Maps and social URLs. The WhatsApp user must press Send. Never claim a message was delivered. Do not include sensitive student data in URLs or analytics.
 
-## 3. Forms and outbound services
+## 3. Company documents and media
 
-Identify the actual email/form destination. Verify sender domain, DNS authentication and delivery provider when email is part of the flow. Use server-side validation, rate limiting and spam protection appropriate to the form. Do not put private SMTP/API credentials in frontend bundles. Do not show "sent" until the server/provider confirms receipt.
+Keep original business documents and consent records in private storage. Deploy only approved, redacted public derivatives. Confirm that document downloads do not expose private records or source folders. For student videos, use approved platform embeds/links and retain source, consent, captions and transcript. Do not cache or re-upload third-party media outside licence/permission.
 
-If a frontend-only enquiry generator creates a WhatsApp message, label the action accurately, such as "Open WhatsApp to send". The user must still complete the send in WhatsApp.
+## 4. Search and analytics
 
-## 4. Data and privacy
+Generate and validate sitemap.xml and robots.txt. Add llms.txt only when configured as an optional public content index. Verify favicon and canonical metadata in production. Ask client to grant Search Console/GA4 access through appropriate invitations; never request credentials. Report property verification, sitemap submission, GA4 tag installation and consent status individually. Do not claim search indexing or rankings are guaranteed.
 
-Collect only the personal information needed to respond. Do not request passport scans or financial documents through an unprotected general enquiry form. Define who can access submissions, how they are retained and when they are deleted. Use TLS. Apply appropriate access controls and protect logs from recording private form contents unnecessarily.
+## 5. Security and privacy
 
-## 5. Production preparation
+Use secure environment settings for tokens and secrets; never commit them. Do not expose passwords, private analytics secrets, personal IDs, banking files or raw student application data. Apply access controls and consent requirements. Keep public downloads separate from private source storage.
 
-- Confirm domain and DNS ownership/access process.
-- Configure HTTPS and canonical production origin.
-- Set environment variables securely.
-- Configure form/email provider and verify sending/receiving.
-- Add analytics only with appropriate privacy/consent treatment.
-- Configure error logging and uptime monitoring where available.
-- Generate production assets and verify cache strategy.
-- Confirm redirect rules, 404 handling and sitemap.
-- Back up current production site/configuration before any migration or replacement.
-- Confirm rollback procedure.
+## 6. Final handover
 
-## 6. Post-deployment checks
-
-Check the real production domain, not only a preview URL. Test direct routes, assets, forms, map, email/phone/WhatsApp, social accounts, favicon, metadata, mobile layout, redirects and 404. Use a test submission agreed with the client. Do not send marketing emails or contact third parties as a deployment check.
-
-## 7. Handover checklist
-
-- [ ] Repository URL and active branch documented.
-- [ ] Framework, runtime and package manager documented.
-- [ ] Local setup/build/test commands documented.
-- [ ] Hosting, domain and DNS responsibilities documented.
-- [ ] Environment variable names documented (no secrets).
-- [ ] Form and email delivery path documented.
-- [ ] Content editing process documented.
-- [ ] Asset replacement and favicon update process documented.
-- [ ] Sitemap/SEO maintenance responsibility documented.
-- [ ] Backup/restore and rollback notes documented.
-- [ ] Known limitations and future work recorded.
-- [ ] Client owns or has access to the required accounts and source files.
-
-## 8. Change management
-
-Use a staging preview for content/layout review where practical. Use branches and understandable commits. Keep production data and code changes separate. Never replace private hosting files such as generated rewrite configuration, environment settings or persistent database paths without a verified deployment plan and explicit approval.
+Provide deployed URL, repository revision, build/test commands, environment variable names (not values), route inventory, WhatsApp behaviour, university official-link inventory, public company-document list, video/story consent status, favicon files, sitemap/robots/llms status, Search Console/GA4 status, backup/rollback process, known limitations and outstanding approvals.

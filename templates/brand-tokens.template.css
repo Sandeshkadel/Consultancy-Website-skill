@@ -1,0 +1,60 @@
+/*
+  CONSULTANCY WEBSITE BRAND TOKENS
+  Replace every placeholder with client-approved values before production.
+  Do not publish a website with unresolved palette or typography values.
+*/
+:root {
+  --color-brand-primary: /* CLIENT_PRIMARY_HEX */;
+  --color-brand-secondary: /* CLIENT_SECONDARY_HEX */;
+  --color-brand-accent: /* CLIENT_ACCENT_HEX */;
+  --color-page: /* CLIENT_BACKGROUND_HEX */;
+  --color-surface: /* CLIENT_SURFACE_HEX */;
+  --color-text: /* CLIENT_TEXT_HEX */;
+  --color-muted: /* CLIENT_MUTED_HEX */;
+  --color-border: /* CLIENT_BORDER_HEX */;
+  --color-on-primary: /* CONTRAST_CHECKED_FOREGROUND */;
+  --color-on-accent: /* CONTRAST_CHECKED_FOREGROUND */;
+
+  --font-heading: /* CLIENT_APPROVED_HEADING_FONT */;
+  --font-body: /* CLIENT_APPROVED_BODY_FONT */;
+  --font-size-hero: clamp(2.125rem, 4.3vw, 3.5rem);
+  --font-size-h1: clamp(2rem, 3.4vw, 2.875rem);
+  --font-size-h2: clamp(1.625rem, 2.5vw, 2.375rem);
+  --font-size-h3: clamp(1.1875rem, 1.7vw, 1.5rem);
+  --font-size-body: 1rem;
+
+  --content-wide: 75rem;
+  --content-reading: 45rem;
+  --gutter-desktop: 2rem;
+  --gutter-tablet: 1.5rem;
+  --gutter-mobile: 1rem;
+  --section-space-desktop: 5.5rem;
+  --section-space-tablet: 4rem;
+  --section-space-mobile: 3rem;
+
+  --radius-card: 0.875rem;
+  --radius-control: 0.625rem;
+  --control-min-height: 3rem;
+  --card-padding: 1.5rem;
+  --component-gap: 1.5rem;
+
+  --motion-fast: 160ms;
+  --motion-normal: 220ms;
+  --motion-slow: 480ms;
+  --motion-ease: cubic-bezier(.2, .8, .2, 1);
+}
+@media (max-width: 767px) {
+  :root {
+    --gutter-desktop: var(--gutter-mobile);
+    --section-space-desktop: var(--section-space-mobile);
+    --card-padding: 1.125rem;
+    --component-gap: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0.01ms;
+    --motion-normal: 0.01ms;
+    --motion-slow: 0.01ms;
+  }
+}

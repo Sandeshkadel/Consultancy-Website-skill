@@ -1,0 +1,4 @@
+asset_id,file_name,page_path,section_name,subject,source_or_creator,licence_or_permission,approval_owner,approved_for_public_use,format,width_px,height_px,aspect_ratio,fit_mode,alt_text,focal_point,last_verified,notes
+logo-primary,logo.svg,Global,Header and footer,Official consultancy logo,Client supplied,Client-owned or licensed,Brand owner,Pending,SVG,,,,contain,Official logo of [consultancy name],center,,Request original file
+favicon-primary,favicon.svg,Global,Browser icon,Approved favicon artwork,Client supplied,Client-owned or licensed,Brand owner,Pending,SVG,,,,contain,,center,,Request separately from logo
+hero-main,hero-main.webp,/,Hero,Approved real or licensed hero subject,Client supplied or licensed,Record licence,Marketing owner,Pending,WebP,,,,cover,,center,,Replace with approved image

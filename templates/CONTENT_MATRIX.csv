@@ -1,0 +1,11 @@
+route,page,section,purpose,required_content,source_owner,media,primary_action,action_destination,status,notes
+/,Home,Hero,Explain the consultancy,Approved H1 and concise introduction,Client owner,Approved hero image,Chat on WhatsApp,Verified wa.me URL,Pending,
+/,Home,Services preview,Explain key services,Approved service summaries,Service owner,Optional service image,Ask about this service,Contextual wa.me URL,Pending,
+/,Home,Country discovery,Show supported countries,Approved country names and source links,Admissions owner,Approved country imagery,Explore country,Country detail route,Pending,
+/,Home,University preview,Show selected institutions,Verified institutions and official URLs,Admissions owner,Approved university assets,Ask about this university,Contextual wa.me URL,Pending,
+/,Home,Trust summary,Show approved proof,Verified public credentials only,Director,Approved document link,View company documents,/company-documents,Pending,Only if public documents approved
+/services/[slug],Service detail,Service information,Explain exact service scope,Approved inclusions and limitations,Service owner,Optional image,Ask about this service,Contextual wa.me URL,Pending,
+/universities/country/[country],Country university list,Institution list,Organize universities by country,Verified institutions and official website URLs,Admissions owner,Approved logos if allowed,Visit official website,Official institution URL,Pending,
+/company-documents,Company Documents,Credential list,Build business trust with evidence,Approved redacted documents,Director,Public PDF derivatives,View document,Approved public file,Pending,Publish only after approval
+/stories,Stories,Video stories,Show authentic approved experiences,Consent and sourced story,Content owner,9:16 social video,Watch original video,Official Instagram/Facebook/TikTok URL,Not requested,Add only if requested
+/reviews,Reviews,Video/text reviews,Show authentic feedback,Approved source and attribution,Content owner,9:16 video or approved quote,View original review,Official source URL,Not requested,Add only if requested

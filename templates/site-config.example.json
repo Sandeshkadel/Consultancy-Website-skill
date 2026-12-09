@@ -1,0 +1,74 @@
+{
+  "site": {
+    "publicName": "",
+    "legalName": "",
+    "domain": "",
+    "locale": "en",
+    "timezone": "",
+    "defaultTitleSuffix": "",
+    "contactPageEnabled": false,
+    "formsEnabled": false
+  },
+  "brand": {
+    "logoPath": "/assets/brand/logo.svg",
+    "faviconPath": "/assets/brand/favicon.svg",
+    "colors": {
+      "primary": "",
+      "secondary": "",
+      "accent": "",
+      "pageBackground": "",
+      "surface": "",
+      "text": "",
+      "mutedText": "",
+      "border": ""
+    },
+    "fonts": {
+      "heading": "",
+      "body": ""
+    }
+  },
+  "contact": {
+    "whatsappNumberInternationalDigits": "",
+    "whatsappUrl": "",
+    "defaultWhatsAppMessage": "",
+    "email": "",
+    "phone": "",
+    "address": "",
+    "googleMapsUrl": "",
+    "businessHours": ""
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "whatsapp": "",
+    "tiktok": "",
+    "youtube": "",
+    "linkedin": ""
+  },
+  "contentFeatures": {
+    "storiesRequested": false,
+    "reviewsRequested": false,
+    "socialVideoAspectRatio": "9:16",
+    "companyDocumentsPageEnabled": false,
+    "teamPageEnabled": true,
+    "teamMessagesEnabled": false,
+    "countryWiseUniversityDirectoryEnabled": true
+  },
+  "search": {
+    "siteSearchEnabled": "auto",
+    "sitemapPath": "/sitemap.xml",
+    "robotsPath": "/robots.txt",
+    "llmsPath": "/llms.txt",
+    "llmsEnabled": false
+  },
+  "integrations": {
+    "googleSearchConsoleProperty": "",
+    "googleSearchConsoleVerified": false,
+    "googleAnalytics4Property": "",
+    "googleAnalytics4WebStream": "",
+    "googleAnalytics4MeasurementId": "",
+    "googleTagManagerId": "",
+    "analyticsConsentConfigured": false,
+    "mapEmbedEnabled": false
+  }
+}

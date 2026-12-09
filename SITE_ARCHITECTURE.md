@@ -1,113 +1,75 @@
 # Site Architecture and Navigation
 
-## 1. Architecture goals
+## 1. Principles
 
-The sitemap should make the business easy to understand and easy to contact. It should also allow search engines and visitors to reach meaningful information directly. Choose pages based on actual content, not an arbitrary target number.
+Build a small, clear set of useful pages. Do not create a route simply to fill a menu. Route visibility depends on user instructions, genuine content, approval and maintenance ownership.
 
-## 2. Recommended sitemap
+The default site has no separate Contact page. The default contact route is a WhatsApp click-to-chat CTA/section placed where the visitor needs it. Add /contact only when the user explicitly asks for a Contact page.
 
-```text
-/
-├── /about
-├── /services
-│   ├── /services/counselling
-│   ├── /services/university-shortlisting
-│   ├── /services/application-support
-│   ├── /services/documentation
-│   ├── /services/test-preparation          (only if offered)
-│   ├── /services/scholarship-guidance      (only if offered)
-│   └── /services/pre-departure             (only if offered)
-├── /destinations
-│   ├── /destinations/australia              (example only)
-│   ├── /destinations/japan                  (example only)
-│   └── /destinations/[approved-country]
-├── /universities
-│   └── /universities/[institution-slug]
-├── /process
-├── /stories
-│   └── /stories/[approved-story-slug]
-├── /reviews
-├── /team
-│   └── /team/[person-slug]                  (optional)
-├── /resources
-│   ├── /resources/[article-slug]
-│   └── /faqs
-├── /contact
-├── /consultation                           (or /apply)
-├── /privacy-policy
-└── /terms-and-conditions
-```
+## 2. Recommended route map
 
-The country names above are route examples, not assumptions about the consultancy's services. Include only approved destinations and institutions.
+- / — Home
+- /about — consultancy identity, approach, trust summary and compact team image cards
+- /services — approved services overview
+- /services/[service-slug] — service detail and contextual WhatsApp CTA
+- /destinations — supported countries
+- /destinations/[country-slug] — country overview, official sources and country-wise institution links
+- /universities — searchable/filterable directory grouped by country
+- /universities/country/[country-slug] — dedicated list of institutions for that country
+- /universities/[university-slug] — institution detail, official website and WhatsApp CTA
+- /process — actual student/customer journey
+- /team — full team profiles and approved individual team-member messages
+- /faqs — approved answers
+- /company-documents — separate public business documents and credentials page; publish when client-approved documents exist
+- /stories and /stories/[story-slug] — only when requested and consented story material exists
+- /reviews — only when requested and authentic reviews are approved
+- /resources and /resources/[article-slug] — only when an editorial owner can keep material current
+- /contact — do not create unless user explicitly asks
+- /privacy-policy and /terms-and-conditions — when required and supported by approved legal text
+- /404 — branded Not Found experience; return HTTP 404 where supported
 
-## 3. Navigation groups
+The exact route set must be confirmed in the project sitemap. A country or university route must not exist as an empty or duplicate template.
 
-A typical primary navigation:
+## 3. Navigation
 
-- Home (logo link)
-- About
-- Services
-- Destinations
-- Universities
-- Student Stories / Resources (select the one most valuable to the audience)
-- Contact
-- Primary CTA: Book a Consultation / Talk to an Adviser
+Keep the main navigation short. Typical labels: Home, About, Services, Destinations, Universities, Process, Team, and a WhatsApp CTA. Add Company Documents when the page exists. Add Stories/Reviews only when requested and populated. Do not show Contact by default; the WhatsApp CTA is a direct external action, not a route.
 
-Possible secondary links in the footer or a Resources dropdown: Team, Reviews, FAQs, News, Privacy and Terms. Do not place every route in the top-level navigation.
+Footer: approved contact details, Chat on WhatsApp, email, phone, office address/hours, Google Maps and official social accounts, plus legal links. Use one canonical configuration source.
 
-## 4. Route and template strategy
+## 4. About and Team separation
 
-Prefer real, refresh-safe URLs. Each public page should return a valid page title, description, canonical URL and useful server-rendered or crawlable content. Do not depend exclusively on client-side hash navigation for a content-heavy public website unless the framework provides a reliable rendering and indexing strategy.
+The About page uses a compact preview of team cards with approved portrait images, names, titles and short summaries. Each card links to /team when that page exists.
 
-Use a limited number of page templates:
+The separate Team page contains fuller profiles and, when the user asks for them, individual team-member messages. A member message must be supplied or approved by that person/client; do not write a first-person statement and attribute it to a real person without approval. Use a clear portrait, exact designation, short bio, responsibilities and a concise message. Do not invent qualifications or years of experience.
 
-1. Landing page: Home.
-2. Editorial page: About, Process, Contact, FAQs.
-3. Listing page: Services, Destinations, Universities, Reviews, Team, Resources.
-4. Detail page: Individual service, country, university, team member, story or article.
-5. Conversion page: Consultation / Enquiry.
-6. Legal page: Privacy and Terms.
+## 5. Service conversion path
 
-Each template should have an agreed content schema. Reuse the template, not duplicate all the markup.
+A service card links to its service detail page where available and has a contextual action such as “Ask about [Service]”. The WhatsApp draft must identify the service, use an approved neutral greeting and avoid personal/sensitive data. The user reviews and sends the message themselves. Never create a form or claim the message was delivered.
 
-## 5. Which pages should exist?
+## 6. Country and university relationship
 
-| Page | Essential? | Create when |
-|---|---|---|
-| Home | Yes | Always; it is the primary overview and conversion entry point. |
-| About | Usually | There is a mission, story, location, operating approach or clear reason to trust the consultancy. |
-| Services | Yes | The business needs to explain what it actually provides. |
-| Destinations | For study-abroad consultancies | The consultancy serves identifiable countries and can maintain accurate information. |
-| Universities | Optional | There is an approved, useful institution list and a reliable way to maintain it. |
-| Process | Usually | The customer journey involves multiple steps or preparation tasks. |
-| Student stories | Optional, high value | Authentic case studies and written consent exist. |
-| Reviews | Optional | Authentic, attributable reviews are available and may legally be republished. |
-| Team | Usually | Named people and real roles improve trust and are approved for publication. |
-| Resources / News | Optional | Someone owns regular updates and can verify time-sensitive claims. |
-| FAQs | Usually | Repeated customer questions can be answered accurately. |
-| Contact | Yes | The visitor needs a clear route to the business. |
-| Consultation / Enquiry | Strongly recommended | A structured enquiry is a primary conversion goal. |
-| Privacy / Terms | Required where applicable | The site collects personal data or operates in a jurisdiction requiring disclosures. Obtain suitable legal review. |
+Country pages link to the matching country university directory and to each supported institution's official website. The directory supports country filters/groups and stable university detail pages. Institution records must contain the official website, source links, country, city when verified, relationship label, source/verification date and publication status.
 
-## 6. Internal linking rules
+Clearly label the relationship (formal partner only with evidence; otherwise listed institution, independent application support or not confirmed). An official university website link is not a claim that the consultancy represents that university.
 
-- Every page must have a route back to a relevant parent or section.
-- Service pages link to a relevant process step and enquiry CTA.
-- Destination pages link to approved institutions and relevant service pages.
-- University detail pages link to the official institution website and a counselling enquiry; clearly distinguish official facts from consultancy commentary.
-- Student stories link to the relevant service or destination only when supported.
-- Resources link to their official sources and a useful next step.
-- Breadcrumbs should reflect the actual route hierarchy, not merely repeat navigation labels.
-- Avoid orphan pages and dead-end article pages.
+## 7. Company documents and trust
 
-## 7. URL conventions
+Use /company-documents as the dedicated page for client-approved public business documents. Organize by category: company registration/licence, relevant government or sector approval, tax/business documents, professional memberships and other verified credentials. Each file must be checked for authenticity, owner, issuer, dates, public-display permission and sensitive information. Do not publish confidential personal or financial records. See TRUST_AND_COMPANY_DOCUMENTS.md.
 
-Use short, descriptive, lowercase, hyphen-separated slugs. Keep slugs stable after launch. Use redirects when changing published URLs. Avoid query strings for canonical page identity unless the framework requires them. Do not encode names or contact data into URLs.
+## 8. Stories and reviews
 
-## 8. Content and route governance
+Stories/Reviews are optional and user-requested. Build the relevant page/section only when genuine approved content exists. For social videos use a vertical 9:16 presentation, the original platform link/embed and captions/transcript. See VIDEO_STORIES_AND_REVIEWS.md.
 
-Maintain one route registry or content manifest. For each route store: slug, page type, title, meta description, canonical path, publication state, owner, related pages and last review date. For country/university data store official source URLs and a `lastVerified` date. An outdated data record should be flagged for review, not silently presented as current.
+## 9. Internal linking and search
 
-## 9. Simpler site alternative
+Every page links to its parent or useful related pages. Country pages link to country institutions; university pages link to country/service pages and official university sites; service pages link to relevant countries, process and contextual WhatsApp actions. Breadcrumbs should match real route hierarchy.
 
-For a small consultancy with limited content, launch with Home, About, Services, Destinations (if relevant), Process, Team, FAQs, Contact and Privacy. Add University, Review, Resource and detail pages only when there is genuine approved material. A small complete website is better than a large site full of empty or duplicated content.
+Add a visible search icon only when the site has enough services, universities, countries or resources to justify site search. Search must return useful internal results, support keyboard/touch, exclude private/draft content and have a useful empty state. It must not be a decorative icon.
+
+## 10. URL and content governance
+
+Use short lowercase hyphenated slugs. Keep canonical URLs stable; redirect changed published slugs. Maintain a route registry with page title, description, canonical path, owner, state, related records and last review date. Include only canonical, public, indexable routes in sitemap.xml. Never include drafts, admin tools, preview URLs or missing records.
+
+## 11. Simpler site alternative
+
+A small consultancy can launch with Home, About, Services, Destinations, Universities, Process, Team, FAQs and footer WhatsApp contact. Add Company Documents when public files are approved. Add Stories/Reviews only when requested. The separate Contact page stays absent unless explicitly requested.

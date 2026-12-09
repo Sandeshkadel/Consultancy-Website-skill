@@ -1,167 +1,135 @@
 # Consultancy Website — Client Brief
 
-> Duplicate this file as `CLIENT_BRIEF.md`. Complete known fields and leave unknown fields explicitly marked `TO BE CONFIRMED`. Do not enter passwords, API keys or other secrets.
+Duplicate this file as CLIENT_BRIEF.md. Complete known fields and mark unknown items TO BE CONFIRMED. Never enter passwords, API keys, 2FA codes or recovery information.
 
 ## 1. Business identity
 
-| Field | Client response |
-|---|---|
-| Public consultancy name | TO BE CONFIRMED |
-| Legal business name (if different) | TO BE CONFIRMED |
-| Short name / acronym | TO BE CONFIRMED |
-| Tagline | TO BE CONFIRMED |
-| Business type | Education consultancy / other: TO BE CONFIRMED |
-| Country and primary market | TO BE CONFIRMED |
-| Main audience | TO BE CONFIRMED |
-| Main language(s) | TO BE CONFIRMED |
-| Domain / preferred domain | TO BE CONFIRMED |
-| Main website goal | Enquiries / appointments / applications / information / TO BE CONFIRMED |
-
-## 2. Brand identity — exact values required
-
-| Role | Exact HEX value | Notes |
-|---|---|---|
-| Primary brand | `#______` | Required |
-| Secondary brand | `#______` | Required |
-| Accent / CTA | `#______` | Required |
-| Page background | `#______` | Required |
-| Card / surface | `#______` | Required |
-| Main text | `#______` | Required |
-| Muted text | `#______` | Optional but preferred |
-| Border / divider | `#______` | Optional |
-
-Logo file: `TO BE UPLOADED SEPARATELY`  
-Favicon file: `TO BE UPLOADED SEPARATELY`  
-Preferred font(s): `TO BE CONFIRMED`  
-Existing brand guidelines / PDF: `TO BE PROVIDED`  
-Visual references and what to retain/avoid: `TO BE PROVIDED`
-
-## 3. Contact and location
-
-| Field | Client response |
-|---|---|
-| Public email address | TO BE CONFIRMED |
-| Public phone number | TO BE CONFIRMED |
-| WhatsApp number | TO BE CONFIRMED |
-| WhatsApp click-to-chat URL | TO BE CONFIRMED |
-| Office / branch name | TO BE CONFIRMED |
-| Full public address | TO BE CONFIRMED |
-| Google Maps place/share URL | TO BE PROVIDED |
-| Business hours and closed days | TO BE CONFIRMED |
-| Enquiry delivery email or service | TO BE CONFIRMED |
-| Emergency / alternate contact (optional) | TO BE CONFIRMED |
-
-## 4. Official social accounts — collect separately
-
-| Platform | Official URL | Public account confirmed? |
-|---|---|---|
-| Facebook | TO BE PROVIDED | Yes / No |
-| Instagram | TO BE PROVIDED | Yes / No |
-| WhatsApp | TO BE PROVIDED | Yes / No |
-| TikTok (optional) | TO BE PROVIDED | Yes / No |
-| YouTube (optional) | TO BE PROVIDED | Yes / No |
-| LinkedIn (optional) | TO BE PROVIDED | Yes / No |
-| Other | TO BE PROVIDED | Yes / No |
-
-## 5. Services
-
-For each service, provide its name, who it helps, what is included, what is not included, the real process, required documents, expected response/timeframe (only if reliable), fees (only if approved for publication) and CTA.
-
-| Service | Description / deliverables | Approved? |
-|---|---|---|
-| One-to-one counselling | TO BE PROVIDED | No |
-| Course / university shortlisting | TO BE PROVIDED | No |
-| Application support | TO BE PROVIDED | No |
-| Documentation guidance | TO BE PROVIDED | No |
-| Test preparation (if offered) | TO BE PROVIDED | No |
-| Visa-document support (describe scope carefully) | TO BE PROVIDED | No |
-| Scholarship guidance | TO BE PROVIDED | No |
-| Pre-departure support | TO BE PROVIDED | No |
-| Other | TO BE PROVIDED | No |
-
-## 6. Destinations and institutions
-
-| Item | Details |
-|---|---|
-| Countries / destinations actually served | TO BE PROVIDED |
-| Countries not served | TO BE PROVIDED |
-| Universities / institutions approved to show | TO BE PROVIDED |
-| Relationship to each institution | Partner / representative / open application / unknown — specify evidence |
-| Official source links for entry criteria | TO BE PROVIDED |
-| Intake periods / deadline sources | TO BE PROVIDED |
-| Scholarships or offers and validity | TO BE PROVIDED |
-
-## 7. Team and proof
-
-| Item | Details |
-|---|---|
-| Founder / director name and approved title | TO BE PROVIDED |
-| Team member names and roles | TO BE PROVIDED |
-| Short biographies | TO BE PROVIDED |
-| Approved portrait files | TO BE PROVIDED |
-| Licences / registration / accreditation evidence | TO BE PROVIDED |
-| Approved statistics with measurement period and source | TO BE PROVIDED |
-| Approved student outcomes / success stories | TO BE PROVIDED |
-| Review text, source URL and consent | TO BE PROVIDED |
-
-## 8. Website scope
-
-Select only the pages that have real content and a clear purpose.
-
-- [ ] Home
-- [ ] About
-- [ ] Services overview
-- [ ] Individual service pages
-- [ ] Destinations overview
-- [ ] Individual country pages
-- [ ] Universities / institutions directory
-- [ ] Individual institution pages
-- [ ] How the process works
-- [ ] Student stories / case studies
-- [ ] Reviews
-- [ ] Team
-- [ ] Resources / news / blog
-- [ ] FAQs
-- [ ] Contact
-- [ ] Book a consultation / enquiry
-- [ ] Privacy policy
-- [ ] Terms and conditions
-- [ ] Other: TO BE CONFIRMED
-
-## 9. Technical requirements
-
 | Field | Response |
 |---|---|
-| Existing repository / source code | TO BE PROVIDED |
-| Existing framework / language | TO BE CONFIRMED |
-| Required framework (if any) | TO BE CONFIRMED |
-| CMS / editing requirement | TO BE CONFIRMED |
-| Hosting provider / plan | TO BE CONFIRMED |
-| Domain and DNS access | Client-managed / access process to be agreed |
-| Form delivery provider | TO BE CONFIRMED |
-| Analytics / Search Console | TO BE CONFIRMED |
-| Cookie / privacy requirements | TO BE CONFIRMED |
-| Required launch date | TO BE CONFIRMED |
+| Public business name | TO BE CONFIRMED |
+| Legal entity name | TO BE CONFIRMED |
+| Country, city and service area | TO BE CONFIRMED |
+| Audience and languages | TO BE CONFIRMED |
+| Actual services offered | TO BE CONFIRMED |
+| Domain and website goal | TO BE CONFIRMED |
 
-## 10. Approval and constraints
+## 2. Brand
 
-- Person authorised to approve content: TO BE CONFIRMED
-- Person authorised to approve brand/visual design: TO BE CONFIRMED
-- Content that must not be changed: TO BE PROVIDED
-- Competitors or websites to avoid imitating: TO BE PROVIDED
-- Accessibility, legal or sector-specific constraints: TO BE PROVIDED
-- Other requirements: TO BE PROVIDED
+| Role | Exact HEX |
+|---|---|
+| Primary | #______ |
+| Secondary | #______ |
+| Accent / CTA | #______ |
+| Background / surface | #______ |
+| Text / muted text | #______ |
 
-## 11. Final content approval
+Logo file: TO BE PROVIDED SEPARATELY  
+Favicon artwork: TO BE PROVIDED SEPARATELY  
+Font preference / brand guide: TO BE CONFIRMED
 
-- [ ] Business facts checked
-- [ ] All service descriptions checked
-- [ ] University / destination information checked
-- [ ] Team details and photographs approved
-- [ ] Reviews / testimonials approved for publication
-- [ ] Contact details tested
-- [ ] Social accounts confirmed official
-- [ ] Google Maps location checked
-- [ ] Logo approved
-- [ ] Favicon approved separately
-- [ ] Colour palette confirmed by exact hex values
+## 3. Contact and social
+
+| Item | Approved public value |
+|---|---|
+| WhatsApp number with country code | TO BE CONFIRMED |
+| Official WhatsApp click-to-chat URL | TO BE CONFIRMED |
+| Approved WhatsApp greeting/message | TO BE CONFIRMED |
+| Public email | TO BE CONFIRMED |
+| Public telephone | TO BE CONFIRMED |
+| Office address and hours | TO BE CONFIRMED |
+| Google Maps place URL | TO BE PROVIDED |
+| Facebook URL | TO BE PROVIDED |
+| Instagram URL | TO BE PROVIDED |
+| TikTok / YouTube / LinkedIn (if used) | TO BE PROVIDED |
+
+Default website scope: WhatsApp contact sections/CTAs, no enquiry forms and no separate Contact page unless the user explicitly requests it. Email and phone are alternatives.
+
+## 4. Services, destinations and universities
+
+| Data | Required client input |
+|---|---|
+| Services and scope/limitations | TO BE PROVIDED |
+| Countries genuinely served | TO BE PROVIDED |
+| Universities approved to list | TO BE PROVIDED |
+| Official website URL for each university | TO BE PROVIDED |
+| Official admissions/programme sources | TO BE PROVIDED |
+| Relationship label and supporting evidence | TO BE PROVIDED |
+| Last-verified date for time-sensitive facts | TO BE PROVIDED |
+
+## 5. Team, stories and reviews
+
+| Item | Required approval |
+|---|---|
+| Team names/designations/bios | TO BE PROVIDED |
+| Approved portraits and publication rights | TO BE PROVIDED |
+| Individual team-member message for separate Team page | TO BE PROVIDED / NOT REQUIRED |
+| Student stories (only if requested) | TO BE PROVIDED |
+| Written review text/source/attribution | TO BE PROVIDED |
+| Video URLs/files: Instagram, Facebook or TikTok | TO BE PROVIDED |
+| Consent for exact text, name, image, face/voice and website/social use | TO BE CONFIRMED |
+
+When stories/reviews are requested, preferred presentation is vertical 9:16 social video. Do not publish without consent.
+
+## 6. Company documents and credentials
+
+| Item | Required input |
+|---|---|
+| Company registration/licence | TO BE PROVIDED |
+| Government/sector approval, if applicable | TO BE PROVIDED |
+| Tax/business certificate, if approved for public display | TO BE PROVIDED |
+| Membership/accreditation, if applicable | TO BE PROVIDED |
+| Issuing authority and jurisdiction | TO BE CONFIRMED |
+| Issue/expiry dates and current status | TO BE CONFIRMED |
+| Verification source and last-checked date | TO BE PROVIDED |
+| Explicit permission to publish and redaction approval | TO BE CONFIRMED |
+
+A separate /company-documents page is created for genuine, approved public files only. Do not upload private IDs, bank statements, personal tax returns or employee documents.
+
+## 7. Page scope
+
+- [ ] Home
+- [ ] About with team image cards
+- [ ] Services and service details
+- [ ] Destinations and country details
+- [ ] Universities and country-wise directory
+- [ ] University detail pages
+- [ ] Process
+- [ ] Team profiles and member messages (separate page)
+- [ ] FAQs
+- [ ] Company Documents / Business Credentials
+- [ ] Student Stories (only when requested)
+- [ ] Reviews (only when requested)
+- [ ] Resources / Blog (only with an editor)
+- [ ] Contact page (only if explicitly requested)
+- [ ] Privacy / Terms
+- [ ] Other: TO BE CONFIRMED
+
+## 8. Search, analytics and technical access
+
+| Item | Status / client response |
+|---|---|
+| Google Search Console property URL | TO BE CONFIRMED |
+| Property type: Domain / URL-prefix | TO BE CONFIRMED |
+| Verified? / current access owner and role | TO BE CONFIRMED |
+| DNS/domain verification support available? | TO BE CONFIRMED |
+| Existing sitemap submitted? | TO BE CONFIRMED |
+| Known indexing/security issues | TO BE CONFIRMED |
+| GA4 property and website web stream | TO BE CONFIRMED |
+| GA4 Measurement ID (G-...) | TO BE CONFIRMED |
+| Google Tag Manager ID (if used) | TO BE CONFIRMED |
+| Cookie/analytics consent requirements | TO BE CONFIRMED |
+| Hosting, framework, domain and deployment | TO BE CONFIRMED |
+
+Grant access by invitation or secure configuration workflow. Do not share account passwords or API secrets.
+
+## 9. Approvals
+
+- Business facts and service scope approved: YES / NO
+- Brand palette and logo approved: YES / NO
+- Favicon approved separately: YES / NO
+- University official links/relationships approved: YES / NO
+- Team photos, details and messages approved: YES / NO
+- Video/reviews consent verified: YES / NO / NOT REQUESTED
+- Company documents/redactions approved: YES / NO / NOT PROVIDED
+- Contact/social/map links tested: YES / NO
+- SEO/Analytics setup approved: YES / NO / PENDING

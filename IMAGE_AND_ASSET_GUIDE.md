@@ -1,101 +1,33 @@
-# Image and Asset Direction
+# Image, Video and Brand Asset Guide
 
-## 1. Asset strategy
+## 1. Asset source and rights
 
-Use images to explain the service and build familiarity. Real business photography is usually more credible than generic stock images. Ask for client-approved photographs of the office, counsellors, team, sessions and relevant student activities. Obtain permission for identifiable people, particularly students.
+Use only client-supplied, client-approved, licensed or original assets with documented usage rights. Do not reuse another business's logo, photography, screenshots, people, video stills or embedded media. Do not present generated imagery as a real student, office, team member or documentary result.
 
-Do not reuse the Radiance or Eclipse logo, photographs, illustrations, screenshots, flags, video stills or embedded assets in a new consultancy website. The references are for design analysis only. Do not copy a university logo or use a third-party brand asset without permission or a legitimate official use.
+## 2. Logo and favicon
 
-## 2. Ask for required brand assets separately
+Request original logo and favicon artwork separately. Keep the original files unchanged. Use the approved logo in header/footer and create a favicon set from separately approved favicon artwork. Test small-size legibility, light/dark tab contrast and deployed file paths.
 
-- **Logo:** original SVG or transparent PNG; vector preferred. Confirm light/dark/mono variants and permitted background use.
-- **Favicon:** separate approved favicon artwork/file. Request SVG/PNG source or a clear instruction to generate a favicon from the supplied logo, followed by client approval. This is not automatically included when a logo is supplied.
+## 3. Photo asset manifest
 
-Check files for transparency, aspect ratio, legibility at small size, correct colour and cropping. Do not stretch or recolour the logo. Avoid adding a generic circle or badge behind it unless that is part of the brand identity.
+For every image record page/section, filename, subject, source/creator, licence/permission, date, dimensions, aspect ratio, crop/focal point, optimized variants and meaningful alt text. Use consistent image treatment. Avoid stretched or falsely cropped certificates, logos, flags and document images.
 
-## 3. Recommended image roles and proportions
+## 4. Team and student media
 
-| Role | Recommended source ratio | Typical export target | Fit |
-|---|---|---|---|
-| Hero wide photo | 16:9 or 3:2 | 1800×1100 or similar | Cover only when subject remains visible |
-| Portrait/team photo | 4:5 or 1:1 | 900×1100 | Cover with approved crop |
-| Service image | 4:3 or 3:2 | 1200×900 | Cover/contain by content type |
-| Destination card | 16:9 | 1200×675 | Cover, consistent focal point |
-| University logo | Original aspect ratio | SVG/PNG | Contain; never crop |
-| Certificate/document | Original aspect ratio | Optimized JPG/PNG/PDF | Contain; never crop text |
-| Review/social preview | 1200×630 | 1200×630 | Crop with safe text margins |
-| Gallery preview | 4:3 or source ratio | Responsive | Fit by category; preserve text artwork |
+Obtain consent for every identifiable person's portrait, name, video, voice, quotation and publication channel. Redact application IDs, passport details, phone numbers, financial/medical details and private documents visible in the background. Keep the original securely; publish only approved derivatives.
 
-The numbers are practical targets, not strict source requirements. Preserve the source ratio whenever cropping would remove important information.
+## 5. Stories and reviews video
 
-## 4. Image selection standards
+When requested, prepare or display story/review videos in vertical 9:16 format suitable for Instagram Reels, Facebook Reels or TikTok. Prefer official platform embeds or source links and follow current platform rules. Store a poster, captions/transcript, alt/accessible description, source attribution and consent record. Do not autoplay or re-upload third-party material without rights. Read VIDEO_STORIES_AND_REVIEWS.md.
 
-For each image record:
+## 6. Company document assets
 
-- intended page and section;
-- subject and composition;
-- source/creator;
-- licence or usage permission;
-- original file path;
-- target format and export size;
-- alt text;
-- focal point / `object-position` when needed;
-- approval status.
+Keep originals private. Publish only client-approved redacted copies and text summaries after issuer, dates, scope, permission and sensitive details are checked. Document PDFs need legible text, safe filenames, appropriate content type, accessible descriptions and verified public paths. Read TRUST_AND_COMPANY_DOCUMENTS.md.
 
-Use an intentional set rather than unrelated photos from different visual styles. Keep people, lighting, contrast and crop quality consistent. Avoid generic airport handshakes, fake graduation scenes, random globe backgrounds or staged laptop photos unless they genuinely support the business story.
+## 7. Image/video performance
 
-## 5. Generated imagery
+Generate responsive sizes and modern formats where supported; set intrinsic dimensions/aspect ratio; lazy-load below-the-fold media; prioritize the actual LCP asset; avoid large background video; use a poster and user-controlled play for video. Do not load multiple social embeds at once if lightweight thumbnails can open the platform.
 
-Generated images may be used for abstract illustrations, non-documentary visual concepts, simple background art or generic educational scenes. They must not be presented as real staff, real students, real university campuses, official certificates, government documents, partner logos or genuine success stories. Use real approved photography for identity and trust.
+## 8. Release check
 
-Do not generate fake logos or text-heavy infographics. Text and logos should be rendered as real design elements, not baked into generated imagery.
-
-## 6. Technical preparation
-
-- Use AVIF or WebP for photographic content where supported, with a suitable fallback strategy.
-- Use SVG for simple vector marks/icons where safe and sanitised.
-- Use responsive `srcset`/`sizes` for major photos where the stack supports it.
-- Lazy-load below-the-fold images; do not lazy-load the primary hero asset when it is the LCP image.
-- Add image width and height or an aspect-ratio box to reduce layout shift.
-- Compress images without visible degradation.
-- Use a CDN only if it fits the hosting and privacy requirements.
-- Do not inline multi-megabyte base64 photographs in HTML.
-- Avoid loading hidden slides or images that are not immediately needed.
-
-## 7. Asset folder conventions
-
-A recommended structure:
-
-```text
-public/
-  assets/
-    brand/
-      logo.svg
-      logo-light.svg
-      favicon.svg
-      favicon.ico
-      apple-touch-icon.png
-    hero/
-    team/
-    services/
-    destinations/
-    universities/
-    stories/
-    gallery/
-```
-
-Use stable, descriptive, lowercase filenames, for example `team-director-name.webp`, `destination-australia-card.webp` or `office-reception.webp`. Avoid spaces, vague names and duplicated `final-final-v2` files.
-
-## 8. Alt text
-
-Alt text should state the image's useful content and context, not begin with "image of". Examples:
-
-- `Counsellor meeting with students in the consultancy office.`
-- `The consultancy reception area in Putalisadak.`
-- `Official university logo for [institution name].`
-
-Use empty alt for decorative shapes and backgrounds. If text appears inside an image, provide the text elsewhere in HTML. Never use a file name as alt text.
-
-## 9. No-image fallback
-
-If no authentic image is available, use a clean typographic layout, a restrained neutral illustration or a branded geometric composition created with CSS. Keep the layout deliberate. Do not place broken image icons, generic avatar circles or stock portraits in production. Mark missing images in the asset manifest and keep the relevant section optional until assets are approved.
+Verify file existence, correct crop, dimensions, compression, format, alt text/captions, rights, consent, no private data leakage, stable paths and layout at mobile/desktop widths.

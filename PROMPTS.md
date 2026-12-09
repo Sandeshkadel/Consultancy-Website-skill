@@ -1,75 +1,39 @@
-# Reusable Prompts for AI Website Work
+# Reusable Prompts for Consultancy Website Work
 
-Use these prompts with the complete skill folder attached or installed. Replace bracketed information only with real client data.
+Attach/install the complete skill pack and read SKILL.md before using these prompts.
 
-## 1. Start a new consultancy website
+## 1. Start a consultancy website
 
-```text
-Read the entire Consultancy Website Design skill pack, beginning with SKILL.md. Treat the supplied client brief and assets as the source of truth. First inspect the existing repository and report its framework, routes, reusable components, deployment constraints and existing behaviour. Then audit the brief and identify missing or conflicting information. Do not invent business facts, palette values, social links, contact details, testimonials, university relationships or credentials. Ask only for the highest-impact missing item. Do not begin a large redesign until the sitemap, exact colour tokens and homepage content structure are coherent.
-```
+Read SKILL.md and the relevant guides. Inspect the repository and client brief. Report the existing stack, routes, content, missing inputs and constraints. Create a sitemap, content matrix, brand token plan and asset plan. Do not invent company facts, credentials, reviews, university relationships or official URLs. Do not create a Contact page unless I ask for one. Use WhatsApp CTAs instead of forms.
 
-## 2. Build the homepage specification
+## 2. Build service pages and WhatsApp actions
 
-```text
-Using PAGE_BLUEPRINTS.md and the approved client brief, create a complete homepage section plan. For every section include its purpose, exact content required, real source/owner, layout composition, image requirement, responsive behaviour, CTA and related internal links. Keep the page clean, calm and conversion-focused. Avoid decorative dots, arbitrary gradients, excessive cards and fake metrics. Do not draft unsupported claims. Return the section plan and a desktop/mobile wireframe description before coding.
-```
+Read PAGE_BLUEPRINTS.md and WHATSAPP_ENQUIRY.md. Build service cards/detail pages using approved descriptions, deliverables and limits. Add an “Ask about this service” click-to-chat action that opens a prefilled WhatsApp draft naming the selected service. Keep official email/phone alternatives. The visitor must press Send; do not create a form or fake success state.
 
-## 3. Establish the exact brand system
+## 3. Build country-wise universities
 
-```text
-Read DESIGN_SYSTEM.md. Create the central design tokens using only the client's exact approved HEX values and font preferences. Do not invent or substitute the palette. Map each colour to semantic roles, test contrast and document any approved foreground/tint adjustment. Define the responsive type scale, content widths, gutters, section spacing, card radius, control height and motion tokens. Produce a token sheet and sample shared components before applying it across the site.
-```
+Read COUNTRY_UNIVERSITY_DIRECTORY.md. Create a country-grouped university directory, country-specific listings and institution detail pages where content is approved. Verify each official university website and admissions URL. Add a separate “Ask about this university” WhatsApp draft naming the institution and country. Clearly label relationship status; never invent links or partner status.
 
-## 4. Create page content and sitemap
+## 4. Add Stories and Reviews
 
-```text
-Read SITE_ARCHITECTURE.md, PAGE_BLUEPRINTS.md and CONTENT_WRITING_RULES.md. Build a sitemap based on the actual services and available content. For each page, define purpose, route, H1, intro, section order, required facts, source/owner, image, CTA, internal links and SEO metadata. Only create pages that have real purpose and enough approved content. Mark missing content as a planning task; do not fill it with invented copy.
-```
+Read VIDEO_STORIES_AND_REVIEWS.md. Add the requested sections/pages only using authentic client-supplied content and explicit consent. Present supplied Instagram Reels, Facebook Reels or TikTok videos in vertical 9:16 frames with poster, source, captions/transcript and accessible controls. Do not autoplay, fabricate, scrape or re-upload third-party videos without rights.
 
-## 5. Implement the full site
+## 5. Add Company Documents
 
-```text
-Follow IMPLEMENTATION_WORKFLOW.md and the rest of this skill. Preserve the existing stack and unrelated work unless there is a documented reason to change them. Build the shared header/footer and token system first, then implement each approved route and real interactions. Ensure the site remains useful without animation and supports reduced motion. Do not add unnecessary visual decoration or dependencies. Connect the form only to a verified destination and report any feature that is not implemented or not tested.
-```
+Read TRUST_AND_COMPANY_DOCUMENTS.md. Create a separate /company-documents page using only genuine company registration/licence/approval or other approved credentials. Verify issuer, scope, dates and permissions; redact personal/financial information; obtain approval of the public copy. Never overstate what a document proves.
 
-## 6. Add imagery and assets
+## 6. SEO, AEO and GEO setup
 
-```text
-Read IMAGE_AND_ASSET_GUIDE.md. Build an asset manifest that records page, section, subject, dimensions, aspect ratio, source, licence/approval and alt text. Ask for the logo and favicon separately. Use real client-approved photographs for real people, office and success stories. Generated imagery may be used only for generic illustration and must not be presented as documentary evidence. Do not reuse photos or logos from reference sites.
-```
+Read SEO_AEO_GEO.md and SEO_METADATA_AND_FAVICON.md. Implement unique metadata, canonical URLs, internal links, accurate structured data, favicon files, sitemap.xml and robots.txt. Add llms.txt only as an optional experimental index of public content. Ask me for Google Search Console property/access and GA4 property/web stream/Measurement ID. Never ask for passwords or promise rankings, indexing or AI citations.
 
-## 7. Build motion and interactions
+## 7. Site search and content optimization
 
-```text
-Follow MOTION_AND_INTERACTIONS.md. Audit every animation and interactive element. For each one, specify the user purpose, default state, pointer/touch/keyboard behaviour, loading/error state and reduced-motion fallback. Keep content visible before animation. Do not use scroll-gated opacity, auto-rotating testimonials, unnecessary parallax or an interaction that has no user value.
-```
+Build an accessible site-search icon only if the content volume warrants it. Search published public content only, show meaningful results and empty states, and exclude private/draft/admin records. Improve internal linking between Home, services, countries, universities, resources and company documents.
 
 ## 8. Responsive and accessibility audit
 
-```text
-Follow RESPONSIVE_AND_ACCESSIBILITY.md and QUALITY_ASSURANCE.md. Inspect the site at 360, 390, 430, 768, 1024, 1280 and 1440 CSS pixels. Check 200% zoom, keyboard-only use, visible focus, forms, dialogs, reduced motion, colour contrast, labels, image alt text and overflow. Fix root causes rather than shrinking text. Return only evidence-based PASS, FAIL and NOT RUN statuses.
-```
+Follow RESPONSIVE_DEVICE_MATRIX.md and QUALITY_ASSURANCE.md. Check 280px to 1920px+, varied heights/orientations, safe areas, keyboard, touch, zoom, reduced motion, focus, contrast, image alternatives and video captions. Report PASS/FAIL/NOT RUN based on actual tests.
 
-## 9. SEO and favicon audit
+## 9. Final release review
 
-```text
-Read SEO_METADATA_AND_FAVICON.md. Audit every public route for unique title, description, canonical URL, robots, Open Graph, social image, structured data eligibility, sitemap and correct status. Verify the favicon is a separate approved asset and all linked file paths exist. Do not invent a location, address, phone number or business category. Return the exact missing metadata/assets and the files that need changes.
-```
-
-## 10. Final release review
-
-```text
-Run the release gates in QUALITY_ASSURANCE.md and DEPLOYMENT_HANDOFF.md. Execute available build, tests and browser checks. Verify live contact links and the actual form delivery path using an approved safe test. Inspect screenshots rather than assuming the layout is correct. Report commit/revision, routes, viewports, PASS, FAIL, NOT RUN, limitations and approvals required. Do not deploy, modify production data or send real outbound communications without the required approval.
-```
-
-## 11. Fix one visual defect without redesigning everything
-
-```text
-Inspect the relevant page, DOM/component, CSS selector, screenshot and existing design tokens. State the exact defect and affected viewport. Make the smallest scoped correction that preserves unrelated content, interactions, routes and brand rules. Do not add a second design system or rewrite the page unless the existing architecture demonstrably prevents a safe fix. Capture before/after screenshots at the affected and neighbouring breakpoints and run the relevant interaction tests.
-```
-
-## 12. Generate client handover
-
-```text
-Use DEPLOYMENT_HANDOFF.md to create a project-specific handover. Include framework/runtime, local commands, routes, hosting process, environment variable names without values, form delivery path, content editing steps, asset/favicon replacement procedure, test status, backups/rollback, limitations and future maintenance tasks. Do not include passwords, tokens or private customer data.
-```
+Run actual build/tests and route/link checks. Verify WhatsApp drafts, official university links, video embeds/consent, company document redactions, favicon paths, sitemap/robots/llms, metadata, Search Console/GA4 status and 404. Report revision, routes, viewports, results and limitations. Do not claim unperformed tests or deployments.

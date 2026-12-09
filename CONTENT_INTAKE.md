@@ -1,67 +1,62 @@
-# Content and Brand Intake Protocol
+# Consultancy Website Content and Technical Intake
 
 ## Purpose
 
-Collect the smallest complete set of information needed to create a credible consultancy website. The AI should not overwhelm the client with a long form in the chat. Review the files first, reuse all supplied information and ask only for missing essentials. A single structured brief can be completed offline when that is easier.
+Gather only the information needed to build a truthful and maintainable consultancy website. Inspect supplied files and prior answers before asking questions. Do not overwhelm the client or repeat answered questions.
 
-## Intake sequence
+## 1. Business and objective
 
-### Stage 1 — Business identity and website objective
+Confirm legal/public business name, location/market, audience, actual service scope, main website goal, languages and domain.
 
-Confirm the public business name, type of consultancy, location/market, target audience, primary website objective and primary conversion action. Examples of conversion actions include booking a counselling session, requesting a call, asking for a shortlist or submitting an enquiry. Do not assume that "apply now" is the correct CTA for every consultancy.
+## 2. Brand assets
 
-### Stage 2 — Brand colours and typography
+Request exact HEX codes for primary, secondary, accent, background, surface and text. Ask for typography preference or permission to recommend fonts. Request original logo and favicon artwork separately. Confirm ownership/usage rights for each supplied asset.
 
-Ask for exact HEX values, not descriptions such as "blue and white". Request at least primary, secondary, CTA/accent, background and text colours. Confirm whether the brand has a written style guide. Ask for preferred fonts or permission to recommend a pair. Keep the supplied palette as the source of truth; contrast corrections may adjust text/surface combinations but must not recolour the brand logo.
+## 3. Contact and location
 
-Suggested question: "Please share the exact HEX codes for your primary, secondary, accent/CTA, background and text colours (for example, `#123456`). Do you have a preferred font, or may I recommend an accessible heading/body pairing?"
+Collect official WhatsApp number/link and approved prefilled messages, public email, phone, business address, hours, Google Maps place URL and official social URLs separately. The standard site has no separate Contact page unless requested. WhatsApp is the primary contact route; no forms are created. Visitors manually review and send the WhatsApp draft.
 
-### Stage 3 — Request logo and favicon as two separate assets
+## 4. Services, countries and universities
 
-Ask both questions independently. The original logo is used in the header, footer and brand placements. The favicon is a separate browser-tab/app identity asset. Accept SVG or transparent PNG where possible. Confirm the owner permits the files to be used. Do not reconstruct a logo from a screenshot unless the client approves that reconstruction.
+For each service, collect its real description, audience, inclusions, exclusions, requirements, responsible team and suitable WhatsApp CTA.
 
-### Stage 4 — Contact and location
+For each country collect supported scope, official government/study sources and approved university IDs.
 
-Collect the public email, phone number, WhatsApp number/link, full office address, public business hours and Google Maps place/share URL. Verify country calling code and the format of click-to-chat links. If the client has multiple branches, ask which branch is the primary contact and whether each branch needs a location page.
+For each university collect exact official name, country/city, official website URL, official admissions/programme links, relationship status/evidence, logo usage permission, last-verified date and suitable WhatsApp CTA. Never invent university websites or partnership labels. Read COUNTRY_UNIVERSITY_DIRECTORY.md.
 
-### Stage 5 — Official social links
+## 5. Team, stories, reviews and video
 
-Ask for Facebook, Instagram and WhatsApp individually. Confirm the links are official and publicly shareable. Optional platforms can be collected later. Do not create a guessed profile URL from a brand name. Do not put social icons in a prominent position when the official URL is unknown.
+Collect approved team names, exact designations, biographies and portraits.
 
-### Stage 6 — Services, countries and institutions
+Stories/Reviews are added only when the user asks. For each item collect original source, exact approved wording, attribution choice and written consent. For video collect the original Instagram Reels, Facebook Reels or TikTok URL/file, permission for website embedding/use, approval for name/face/voice, poster/thumbnail, captions/transcript and publication duration. Default presentation is vertical 9:16. Read VIDEO_STORIES_AND_REVIEWS.md.
 
-For every service, collect a plain-language description, practical deliverables, limitations, fees (only if public), eligibility, next step and owner/SME. For each destination or university, collect the relationship status and an authoritative official source for current facts. Do not use "partner university" unless the client supplies evidence and approval to say so.
+## 6. Company documents and credentials
 
-### Stage 7 — People, reviews and proof
+Ask which genuine public business documents the client wants displayed: registration/licence, sector/government approvals, tax/business documents, memberships or other credentials. Collect issuing authority, jurisdiction, legal entity, dates/status, verification source, public-display permission and redaction approval. Never request private personal or financial records for a public page. The dedicated /company-documents route is published only when approved documents exist. Read TRUST_AND_COMPANY_DOCUMENTS.md.
 
-Collect approved names, designations, bios, portraits and order. Collect testimonials only with source and publication consent. Store the exact wording and attribution supplied by the client; do not embellish. For statistics, collect definition, value, measurement period, calculation method and source. Do not turn a vanity number into a success claim.
+## 7. Search Console and Analytics
 
-### Stage 8 — Technical and operational details
+Ask:
+- Is Google Search Console already configured? What is the exact Domain or URL-prefix property and is it verified?
+- Who can grant the developer the appropriate access? Is DNS/domain access available if verification is pending?
+- Is sitemap.xml already submitted? Are there known indexing/manual-action problems?
+- Is Google Analytics 4 configured? What is the GA4 property, website web stream and Measurement ID (G-...)?
+- Is Google Tag Manager used? Is a privacy/cookie consent setup required?
 
-Inspect the existing repo and hosting constraints. Confirm whether the client needs a CMS, multilingual content, analytics, CRM integration, email notifications or a booking system. Do not ask for credentials in chat or commit them to a repository. Use secure secrets/configuration channels for credentials.
+Never ask for passwords, 2FA codes, API secrets or recovery information in chat. Use a delegated account invitation or client-assisted verification. Do not deploy tracking before permission and consent requirements are agreed. Read SEO_AEO_GEO.md.
+
+## 8. Technical scope
+
+Inspect the existing codebase and hosting first. Confirm stack, CMS needs, multilingual requirements, integrations, domain/DNS constraints, deployment process and maintenance owner. Do not add a database, CMS, admin interface or third-party script without a clear need.
 
 ## Missing-information handling
 
-Classify fields as:
+Classify missing items as blocking, important/non-blocking or optional. Continue with a well-labelled content plan when a non-blocking asset is missing. Never publish placeholders as facts. Ask one direct question for the next material blocker.
 
-- **Blocking:** brand palette, official business identity, primary conversion action, intended service offering, core contact destination or an existing technical constraint that changes architecture.
-- **Important but non-blocking:** team biographies, individual university details, verified statistics, blog copy, optional social platforms.
-- **Optional:** secondary animations, decorative extras, optional resource pages.
+## Validation
 
-Proceed with page planning when non-blocking content is missing. Mark it in the content matrix with an owner and status. Do not manufacture content to fill a gap. Ask one direct follow-up question for the highest-impact missing input; do not repeat questions already answered.
+Verify colour format, official social links, WhatsApp number/account, email, phone, map, university URLs, review source/consent, video permissions, document authenticity/publication permission and analytics property details. Mark each as confirmed, pending or unavailable.
 
-## Validation rules
+## Completion gate
 
-- HEX colour must match `#RRGGBB` or an explicitly supported alpha format; normalize to uppercase in the token source.
-- Email must be syntactically valid and confirmed by the client.
-- Phone numbers must include a country calling code when the site serves international visitors.
-- WhatsApp links must use the official `wa.me` pattern or a verified official share URL; do not include spaces, `+` or punctuation inside a `wa.me` phone path.
-- Social links must resolve to the intended account.
-- Google Maps link must resolve to the intended office/branch. Do not infer a pin from a postal address if the client can provide a place link.
-- Image use must have an owner/source and permission status.
-- Review quotations must have a publication source and consent status.
-- University relationships must be labelled accurately (formal partner, listed option, independent application or not confirmed).
-
-## Intake completion gate
-
-Do not call intake complete until the business identity, goal, services, brand palette, logo status, favicon status, contact email, phone/WhatsApp, office location, Google Maps location and official Facebook/Instagram links are either supplied or explicitly marked as unavailable. A missing asset may remain pending for a preview, but it must block a claim of final brand completeness.
+The intake is complete when business identity, objective, palette, logo/favicon status, service scope, WhatsApp/email/phone, destination coverage, university source list, required public documents and technical access status are confirmed or explicitly marked pending/unavailable.
